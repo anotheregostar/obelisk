@@ -1,0 +1,24 @@
+{
+  "vaultCommit": "3d96d476b041f11ed98c8e29ae820fa2c79eff0b",
+  "sourceStatus": "reviewed-local-snapshot",
+  "notes": 350,
+  "dmSummaries": 18,
+  "htmlPages": 354,
+  "latestWaterdeepSession": "2026-11-21",
+  "audience": "public-rendered-vault",
+  "renderSnapshotSha256": "324e2f398a2408a358f105f82391295f7d828b6fb0548bbac9c2629e46bb995c",
+  "builtAt": "2026-12-25T21:26:04.680565+00:00",
+  "ui": {
+    "recentJournals": 5,
+    "pcTimeline": "scene-first",
+    "locationHistory": "typed-encounters-and-discoveries",
+    "eventHistory": "scene-first-role-groups",
+    "questHistory": "typed-objectives-rewards-activity",
+    "npcHistory": "native-scene-and-roles",
+    "npcRelationshipGraph": "one-hop-default",
+    "itemHistory": "typed-activity-and-references",
+    "factionHistory": "typed-activity-and-roles"
+  },
+  "uiUpdatedAt": "2026-12-25T22:51:58.257384+00:00",
+  "rendererCommit": "b9fa2288ff6ab416f049abfc9474e62eaef1fac8"
+}
