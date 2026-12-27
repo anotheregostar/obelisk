@@ -17,8 +17,11 @@
     "npcHistory": "native-scene-and-roles",
     "npcRelationshipGraph": "one-hop-default",
     "itemHistory": "typed-activity-and-references",
-    "factionHistory": "typed-activity-and-roles"
+    "factionHistory": "typed-activity-and-roles",
+    "entityViews": "native-compact-obsidian-parity",
+    "portraitCarousel": "native-overlay",
+    "sessionSummary": "native-schema2"
   },
-  "uiUpdatedAt": "2026-12-25T22:51:58.257384+00:00",
-  "rendererCommit": "b9fa2288ff6ab416f049abfc9474e62eaef1fac8"
+  "uiUpdatedAt": "2026-12-27T07:00:01.972429+00:00",
+  "rendererCommit": "5586b507518fb24f716440445d83c95d1c0b5975"
 }
