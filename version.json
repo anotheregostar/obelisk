@@ -20,8 +20,12 @@
     "factionHistory": "typed-activity-and-roles",
     "entityViews": "native-compact-obsidian-parity",
     "portraitCarousel": "native-overlay",
-    "sessionSummary": "native-schema2"
+    "sessionSummary": "native-schema2-and-canonical-legacy",
+    "playerSummary": "native-journal-moments",
+    "longSummary": "native-session-reports",
+    "dmSummary": "native-ledgers-direct-open-authored-callouts",
+    "pcLinks": "canonical-declared-short-alias"
   },
-  "uiUpdatedAt": "2026-12-27T07:00:01.972429+00:00",
-  "rendererCommit": "5586b507518fb24f716440445d83c95d1c0b5975"
+  "uiUpdatedAt": "2026-12-27T16:26:16.342006+00:00",
+  "rendererCommit": "9712dbba966f31ce05c3bcdbd493f03114b5d5a3"
 }
